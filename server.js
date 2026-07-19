@@ -22,5 +22,5 @@ const server = http.createServer((req, res) => {
     }
 })
 server.listen(5000, () => {
-    console.log(`Load balancer running at http://localhost:5080/`);
+    console.log(`Load balancer running at http://localhost:5000/`);
 })
